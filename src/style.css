@@ -1,0 +1,150 @@
+@import "tailwindcss";
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+    color: #113b39;
+    font-family: Arial, sans-serif;
+  }
+  button,
+  a {
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  button:disabled {
+    opacity: 0.3;
+    cursor: default;
+  }
+  section:not(#Home) {
+    padding-block: clamp(3rem, 7vw, 7rem);
+  }
+  h1,
+  h2 {
+    font-family: Georgia, serif;
+    line-height: 1.03;
+    letter-spacing: -0.055em;
+  }
+  h1 {
+    font-size: clamp(3.6rem, 7.9vw, 8rem);
+  }
+  h1 i {
+    color: #ccedac;
+  }
+  h2 {
+    font-size: clamp(2.3rem, 4vw, 4rem);
+    margin: 14px 0 32px;
+  }
+  h3 {
+    font-size: 1.28rem;
+    letter-spacing: -0.02em;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  small,
+  .label {
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #087362;
+  }
+  .label {
+    color: #cdeeae;
+  }
+  section:not(#Home) p {
+    line-height: 1.75;
+    color: #506260;
+  }
+  article {
+    padding: 26px 0;
+    border-top: 1px solid #13393733;
+  }
+  article b,
+  b {
+    display: block;
+    color: #087362;
+    font-size: 14px;
+    margin: 7px 0;
+  }
+  dialog button,
+  dialog a {
+    padding: 10px;
+    border-radius: 8px;
+  }
+  dialog button:hover,
+  dialog a:hover {
+    background: #e4efed;
+  }
+}
+.wrap {
+  width: min(89%, 1320px);
+  margin: auto;
+}
+.hero {
+  background: #073635;
+}
+.wash {
+  background:
+    linear-gradient(90deg, #073635 44%, transparent 75%),
+    linear-gradient(0deg, #021f2088, transparent 45%);
+}
+.btn,
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 13px 21px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 14px;
+  width: fit-content;
+  background: #0b5049;
+  color: white;
+}
+.tag {
+  background: #edf4ef;
+  color: #15514a;
+  padding: 9px 15px;
+  font-weight: 500;
+}
+.lime {
+  background: #ccedac;
+  color: #073635;
+}
+.ghost {
+  background: transparent;
+  border: 1px solid #ffffff80;
+}
+.btn:hover,
+button.tag:hover {
+  background: #147569;
+  color: white;
+  transform: translateY(-2px);
+}
+.intro {
+  animation: enter 0.7s ease-out;
+}
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@media (max-width: 767px) {
+  .wash {
+    background: linear-gradient(#073635 49%, transparent 71%, #021f2088);
+  }
+  #Experience {
+    padding-bottom: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
