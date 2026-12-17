@@ -27,13 +27,15 @@ export const historySections = [
     entries: [
       {
         title: "Onboard Observer",
-        organization: "Department of Fisheries · Chattogram",
+        organization:
+          "Department of Fisheries · Chattogram · April 2022 - October 2025",
         description:
           "Recorded catch composition and fishing operations and monitored compliance with fisheries regulations.",
       },
       {
         title: "Technical Service Officer",
-        organization: "Renata Limited · 2021–2023",
+        organization:
+          "Renata Limited · Mirpur 7, Dhaka · March 2021 - November 2021",
         description:
           "Provided technical support and maintained relationships with clients.",
       },
